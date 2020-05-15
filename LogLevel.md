@@ -4,11 +4,11 @@ Implementation:
 ```cs
 enum LogLevel
 {
-	case Trace;
-	case Debug;
-	case Success;
-	case Warning;
-	case Error;
-	case Off;
+    case Trace;
+    case Debug;
+    case Success;
+    case Warning;
+    case Error;
+    case Off;
 }
 ```
