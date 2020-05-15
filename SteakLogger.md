@@ -1,6 +1,6 @@
-`SteakLogger.SteakLogger` is a static class containing information about how logging will be done.
+`SteakLogging.Logger` is a class used for logging.
 
-Properties:<br>
+Static Properties:<br>
     - `Format`: The universal format for loggers (Default = "[%t] %n: %m"<br>
     - `TraceColor`: The color of `LogLevel.Trace` logs (Default = ConsoleColor.White)<br>
     - `DebugColor`: The color of `LogLevel.Debug` logs (Default = ConsoleColor.Cyan)<br>
