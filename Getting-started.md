@@ -13,7 +13,7 @@ namespace Example
             let logger = scope Logger("MyLogger", .Trace);
             logger.Trace("Trace");
             logger.Debug("Debug");
-            logger.Info("Info");
+            logger.Success("Success");
             logger.Warning("Warning");
             logger.Error("Error");
         }
