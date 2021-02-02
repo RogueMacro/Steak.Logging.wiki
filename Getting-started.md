@@ -2,7 +2,7 @@ Welcome to the SteakLogger wiki!
 
 Here's a quick example on using the Logger type:
 ```cs
-using SteakLogger;
+using Steak.Logging;
 
 namespace Example
 {
@@ -10,16 +10,16 @@ namespace Example
     {
         static void Main()
         {
-            let logger = scope Logger("MyLogger", .Trace);
+            let logger = scope ConsoleLogger("MyLogger", .Trace);
             logger.Trace("Trace");
-            logger.Debug("Debug");
-            logger.Success("Success");
+            logger.Info("Info");
             logger.Warning("Warning");
             logger.Error("Error");
+            logger.Success("Success");
         }
     }
 }
 ```
 
-First, we create a logger variable with the name "MyLogger" and a minimum logging level of LogLevel.Trace.
-Then we log a message with all the 5 log levels.
+First, we create a [`ConsoleLogger`](/Loggers) with the name "MyLogger" and a minimum logging level of [`LogLevel.Trace`](/LogLevel).
+Then we log 5 messages with all the 5 log levels.
