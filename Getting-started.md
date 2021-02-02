@@ -21,5 +21,5 @@ namespace Example
 }
 ```
 
-First, we create a [`ConsoleLogger`](/Loggers) with the name "MyLogger" and a minimum logging level of [`LogLevel.Trace`](/LogLevel).
+First, we create a [`ConsoleLogger`](Loggers) with the name "MyLogger" and a minimum logging level of [`LogLevel.Trace`](LogLevel).
 Then we log 5 messages with all the 5 log levels.
